@@ -26,6 +26,6 @@ evidence:
     regime: uk_psti
 verification:
   status: verified
-  checked: "2026-10-21"
-  text_sha256: 3541bb8b150773af7eaa338d4c5b0cbea4ebb35912af624873abe5b99b273ac4
+  checked: "2026-12-21"
+  text_sha256: e1338f8336a9e76269d57ff8ae3dcc8e5bbd4345073bf7e4279758d769a0fdbd
 notes: "The page is GL.iNet's PSTI support period table and names no region; recorded as UK, the regime it is published under. The date is the pre-defined minimum, not a guaranteed end."

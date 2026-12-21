@@ -31,6 +31,6 @@ evidence:
     regime: vendor_policy
 verification:
   status: verified
-  checked: "2026-10-21"
-  text_sha256: 0508f038bf285c6565146ec5f0fd72cc4a7333206f068f47454e4d41cb2ff12e
+  checked: "2026-12-21"
+  text_sha256: 2ca5923e8b53c80d405ecfdcc2233550e7ca14f4a4ca4d4d470f60c29ef383ae
 notes: "Google's table gives the US Google Store release date and the release date plus 5 years (minimum), in US month/day/year format. Google's page names no region; dates are anchored to the US Google Store."

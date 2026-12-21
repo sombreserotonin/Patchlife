@@ -26,6 +26,6 @@ evidence:
     regime: au_smart_device_rules
 verification:
   status: verified
-  checked: "2026-10-21"
-  text_sha256: 9ca0301c111c959545c1041f5e3d5e0da8e333a457a1ec57eef507bda9a36ac9
+  checked: "2026-12-21"
+  text_sha256: b4aff2ac4cbd22177d0a4c1a1bc89c7ee27f843423d777f42f51ea0466bf3081
 notes: The statement's footnote says the date may be extended for products not yet at end of life.
