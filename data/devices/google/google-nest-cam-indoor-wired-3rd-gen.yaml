@@ -42,6 +42,6 @@ evidence:
     regime: au_smart_device_rules
 verification:
   status: verified
-  checked: "2026-10-21"
-  text_sha256: ebf808a56445ae975e1100b37eaa761e0870499f1761ecfe3448035131ad4bd1
+  checked: "2026-12-21"
+  text_sha256: f71e375021ea7d868305e2cee5c627be99ae7219e5b0ba40c79191ccd9f22a4a
 notes: "Google's table gives the US Google Store release date and the release date plus 5 years (minimum), in US month/day/year format. Google's page names no region; dates are anchored to the US Google Store. Also listed in Google's Australian Cyber Security Rules statement of compliance (February 2026), which applies where sold in Australia."

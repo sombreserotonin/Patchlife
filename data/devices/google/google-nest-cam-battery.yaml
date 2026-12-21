@@ -53,6 +53,6 @@ evidence:
     regime: au_smart_device_rules
 verification:
   status: verified
-  checked: "2026-10-21"
-  text_sha256: 8ee49d5af1842977a7595b5f0a3f7a7169a92b1e977320d24c25aa485d0913cf
+  checked: "2026-12-21"
+  text_sha256: 54884f10786c5ad553ff5531ff3900fc556ec5ba01f7eff58a337a046f4cca13
 notes: "Google's table gives the US Google Store release date and the release date plus 5 years (minimum), in US month/day/year format. Also listed in Google's UK PSTI (April 2024) and Australian Cyber Security Rules (February 2026) statements of compliance, each applying where sold in that country. Google's page names no region; dates are anchored to the US Google Store. Google's table lists this model as currently receiving critical security updates (checked 2026-10-21); the 5-year minimum has passed."

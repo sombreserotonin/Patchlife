@@ -42,6 +42,6 @@ evidence:
     regime: uk_psti
 verification:
   status: verified
-  checked: "2026-10-21"
-  text_sha256: 7a683937e84e2689f9e00667ef2bb0d966b2316e8f9624e7680240295e65f3d4
+  checked: "2026-12-21"
+  text_sha256: 6937035ee7dadf1731791b7eaf7bad47c642c7575e8dd58e67b91fa579311cd7
 notes: "Google's table gives the US Google Store release date and the release date plus 5 years (minimum), in US month/day/year format. Also listed in Google's UK PSTI statement of compliance (April 2024), which applies where sold in the UK. Google's page names no region; dates are anchored to the US Google Store. Google's table lists this model as currently receiving critical security updates (checked 2026-10-21); the 5-year minimum has passed."
