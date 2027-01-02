@@ -1,6 +1,6 @@
 # Measures
 
-Generated on 2026-12-02 (UTC) by housekeeping.yml from `node scripts/data-report.mjs`, for 2026-12. The first four rows are the Measures in docs/PLAN.md.
+Generated on 2027-01-02 (UTC) by housekeeping.yml from `node scripts/data-report.mjs`, for 2027-01. The first four rows are the Measures in docs/PLAN.md.
 
 ```
 Verified records                1322
@@ -43,10 +43,10 @@ Category
   streaming-device  8
   thermostat        4
 
-Status on 2026-12-02
-  supported    1076
-  ending_soon  100
-  ended        146
+Status on 2027-01-02
+  supported    1023
+  ending_soon  98
+  ended        201
   unknown      0
 
 Verification
